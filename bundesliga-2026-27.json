@@ -1,42 +1,7 @@
 {
   "season": "2026/27",
-  "generatedAt": "2026-11-28T15:26:36Z",
+  "generatedAt": "2026-11-29T14:30:06Z",
   "fixtures": [
-    {
-      "id": "2627|11|83250",
-      "matchday": 11,
-      "kickoff": "2026-11-28T14:30:00Z",
-      "homeTeam": "Mainz 05",
-      "awayTeam": "Union Berlin"
-    },
-    {
-      "id": "2627|11|83251",
-      "matchday": 11,
-      "kickoff": "2026-11-28T14:30:00Z",
-      "homeTeam": "Hamburg",
-      "awayTeam": "Bayern Munich"
-    },
-    {
-      "id": "2627|11|83252",
-      "matchday": 11,
-      "kickoff": "2026-11-28T14:30:00Z",
-      "homeTeam": "FC Koln",
-      "awayTeam": "Elversberg"
-    },
-    {
-      "id": "2627|11|83254",
-      "matchday": 11,
-      "kickoff": "2026-11-28T14:30:00Z",
-      "homeTeam": "SC Paderborn 07",
-      "awayTeam": "Schalke 04"
-    },
-    {
-      "id": "2627|11|83247",
-      "matchday": 11,
-      "kickoff": "2026-11-28T17:30:00Z",
-      "homeTeam": "Stuttgart",
-      "awayTeam": "Ein Frankfurt"
-    },
     {
       "id": "2627|11|83249",
       "matchday": 11,
@@ -2327,6 +2292,51 @@
       "awayTeam": "M'gladbach",
       "homeGoals": 3,
       "awayGoals": 3
+    },
+    {
+      "id": "2627|11|83250",
+      "matchday": 11,
+      "kickoff": "2026-11-28T14:30:00Z",
+      "homeTeam": "Mainz 05",
+      "awayTeam": "Union Berlin",
+      "homeGoals": 2,
+      "awayGoals": 1
+    },
+    {
+      "id": "2627|11|83251",
+      "matchday": 11,
+      "kickoff": "2026-11-28T14:30:00Z",
+      "homeTeam": "Hamburg",
+      "awayTeam": "Bayern Munich",
+      "homeGoals": 0,
+      "awayGoals": 0
+    },
+    {
+      "id": "2627|11|83252",
+      "matchday": 11,
+      "kickoff": "2026-11-28T14:30:00Z",
+      "homeTeam": "FC Koln",
+      "awayTeam": "Elversberg",
+      "homeGoals": 5,
+      "awayGoals": 0
+    },
+    {
+      "id": "2627|11|83254",
+      "matchday": 11,
+      "kickoff": "2026-11-28T14:30:00Z",
+      "homeTeam": "SC Paderborn 07",
+      "awayTeam": "Schalke 04",
+      "homeGoals": 8,
+      "awayGoals": 1
+    },
+    {
+      "id": "2627|11|83247",
+      "matchday": 11,
+      "kickoff": "2026-11-28T17:30:00Z",
+      "homeTeam": "Stuttgart",
+      "awayTeam": "Ein Frankfurt",
+      "homeGoals": 2,
+      "awayGoals": 2
     }
   ],
   "market": {
