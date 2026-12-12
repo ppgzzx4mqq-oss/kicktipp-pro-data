@@ -1,14 +1,7 @@
 {
   "season": "2026/27",
-  "generatedAt": "2026-12-11T23:19:46Z",
+  "generatedAt": "2026-12-12T08:56:20Z",
   "fixtures": [
-    {
-      "id": "2627|13|83269",
-      "matchday": 13,
-      "kickoff": "2026-12-11T19:30:00Z",
-      "homeTeam": "Hamburg",
-      "awayTeam": "Schalke 04"
-    },
     {
       "id": "2627|13|83264",
       "matchday": 13,
@@ -250,7 +243,7 @@
     {
       "id": "2627|16|83298",
       "matchday": 16,
-      "kickoff": "2027-01-13T19:30:00Z",
+      "kickoff": "2027-01-14T19:30:00Z",
       "homeTeam": "Schalke 04",
       "awayTeam": "Werder Bremen"
     },
@@ -2361,6 +2354,15 @@
       "awayTeam": "Stuttgart",
       "homeGoals": 5,
       "awayGoals": 2
+    },
+    {
+      "id": "2627|13|83269",
+      "matchday": 13,
+      "kickoff": "2026-12-11T19:30:00Z",
+      "homeTeam": "Hamburg",
+      "awayTeam": "Schalke 04",
+      "homeGoals": 1,
+      "awayGoals": 3
     }
   ],
   "market": {
