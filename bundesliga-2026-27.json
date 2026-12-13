@@ -1,21 +1,7 @@
 {
   "season": "2026/27",
-  "generatedAt": "2026-12-13T03:06:25Z",
+  "generatedAt": "2026-12-13T20:11:55Z",
   "fixtures": [
-    {
-      "id": "2627|13|83267",
-      "matchday": 13,
-      "kickoff": "2026-12-13T14:30:00Z",
-      "homeTeam": "Mainz 05",
-      "awayTeam": "Freiburg"
-    },
-    {
-      "id": "2627|13|83266",
-      "matchday": 13,
-      "kickoff": "2026-12-13T16:30:00Z",
-      "homeTeam": "Hoffenheim",
-      "awayTeam": "Bayern Munich"
-    },
     {
       "id": "2627|13|83271",
       "matchday": 13,
@@ -2373,6 +2359,24 @@
       "awayTeam": "Ein Frankfurt",
       "homeGoals": 2,
       "awayGoals": 2
+    },
+    {
+      "id": "2627|13|83267",
+      "matchday": 13,
+      "kickoff": "2026-12-13T14:30:00Z",
+      "homeTeam": "Mainz 05",
+      "awayTeam": "Freiburg",
+      "homeGoals": 1,
+      "awayGoals": 4
+    },
+    {
+      "id": "2627|13|83266",
+      "matchday": 13,
+      "kickoff": "2026-12-13T16:30:00Z",
+      "homeTeam": "Hoffenheim",
+      "awayTeam": "Bayern Munich",
+      "homeGoals": 3,
+      "awayGoals": 1
     }
   ],
   "market": {
