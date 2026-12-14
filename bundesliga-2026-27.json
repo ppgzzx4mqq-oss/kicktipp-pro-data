@@ -1,14 +1,7 @@
 {
   "season": "2026/27",
-  "generatedAt": "2026-12-13T21:23:31Z",
+  "generatedAt": "2026-12-14T09:41:15Z",
   "fixtures": [
-    {
-      "id": "2627|13|83271",
-      "matchday": 13,
-      "kickoff": "2026-12-13T18:30:00Z",
-      "homeTeam": "Werder Bremen",
-      "awayTeam": "Leverkusen"
-    },
     {
       "id": "2627|14|83273",
       "matchday": 14,
@@ -2377,6 +2370,15 @@
       "awayTeam": "Bayern Munich",
       "homeGoals": 3,
       "awayGoals": 1
+    },
+    {
+      "id": "2627|13|83271",
+      "matchday": 13,
+      "kickoff": "2026-12-13T18:30:00Z",
+      "homeTeam": "Werder Bremen",
+      "awayTeam": "Leverkusen",
+      "homeGoals": 0,
+      "awayGoals": 3
     }
   ],
   "market": {
