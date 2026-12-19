@@ -1,35 +1,7 @@
 {
   "season": "2026/27",
-  "generatedAt": "2026-12-19T12:13:15Z",
+  "generatedAt": "2026-12-19T17:09:15Z",
   "fixtures": [
-    {
-      "id": "2627|14|83275",
-      "matchday": 14,
-      "kickoff": "2026-12-19T14:30:00Z",
-      "homeTeam": "Leverkusen",
-      "awayTeam": "Ein Frankfurt"
-    },
-    {
-      "id": "2627|14|83277",
-      "matchday": 14,
-      "kickoff": "2026-12-19T14:30:00Z",
-      "homeTeam": "Augsburg",
-      "awayTeam": "SC Paderborn 07"
-    },
-    {
-      "id": "2627|14|83278",
-      "matchday": 14,
-      "kickoff": "2026-12-19T14:30:00Z",
-      "homeTeam": "Mainz 05",
-      "awayTeam": "FC Koln"
-    },
-    {
-      "id": "2627|14|83281",
-      "matchday": 14,
-      "kickoff": "2026-12-19T14:30:00Z",
-      "homeTeam": "Elversberg",
-      "awayTeam": "Hamburg"
-    },
     {
       "id": "2627|14|83274",
       "matchday": 14,
@@ -311,18 +283,11 @@
       "awayTeam": "FC Koln"
     },
     {
-      "id": "2627|19|83318",
+      "id": "2627|19|83322",
       "matchday": 19,
-      "kickoff": "2027-01-30T14:30:00Z",
-      "homeTeam": "Bayern Munich",
-      "awayTeam": "Schalke 04"
-    },
-    {
-      "id": "2627|19|83319",
-      "matchday": 19,
-      "kickoff": "2027-01-30T14:30:00Z",
-      "homeTeam": "Dortmund",
-      "awayTeam": "Hoffenheim"
+      "kickoff": "2027-01-29T19:30:00Z",
+      "homeTeam": "Augsburg",
+      "awayTeam": "Ein Frankfurt"
     },
     {
       "id": "2627|19|83320",
@@ -339,32 +304,11 @@
       "awayTeam": "SC Paderborn 07"
     },
     {
-      "id": "2627|19|83322",
-      "matchday": 19,
-      "kickoff": "2027-01-30T14:30:00Z",
-      "homeTeam": "Augsburg",
-      "awayTeam": "Ein Frankfurt"
-    },
-    {
       "id": "2627|19|83323",
       "matchday": 19,
       "kickoff": "2027-01-30T14:30:00Z",
       "homeTeam": "Mainz 05",
       "awayTeam": "Hamburg"
-    },
-    {
-      "id": "2627|19|83324",
-      "matchday": 19,
-      "kickoff": "2027-01-30T14:30:00Z",
-      "homeTeam": "Union Berlin",
-      "awayTeam": "Leverkusen"
-    },
-    {
-      "id": "2627|19|83325",
-      "matchday": 19,
-      "kickoff": "2027-01-30T14:30:00Z",
-      "homeTeam": "FC Koln",
-      "awayTeam": "Stuttgart"
     },
     {
       "id": "2627|19|83326",
@@ -374,11 +318,39 @@
       "awayTeam": "M'gladbach"
     },
     {
-      "id": "2627|20|83327",
-      "matchday": 20,
-      "kickoff": "2027-02-06T14:30:00Z",
+      "id": "2627|19|83318",
+      "matchday": 19,
+      "kickoff": "2027-01-30T17:30:00Z",
       "homeTeam": "Bayern Munich",
-      "awayTeam": "Elversberg"
+      "awayTeam": "Schalke 04"
+    },
+    {
+      "id": "2627|19|83324",
+      "matchday": 19,
+      "kickoff": "2027-01-31T14:30:00Z",
+      "homeTeam": "Union Berlin",
+      "awayTeam": "Leverkusen"
+    },
+    {
+      "id": "2627|19|83319",
+      "matchday": 19,
+      "kickoff": "2027-01-31T16:30:00Z",
+      "homeTeam": "Dortmund",
+      "awayTeam": "Hoffenheim"
+    },
+    {
+      "id": "2627|19|83325",
+      "matchday": 19,
+      "kickoff": "2027-01-31T18:30:00Z",
+      "homeTeam": "FC Koln",
+      "awayTeam": "Stuttgart"
+    },
+    {
+      "id": "2627|20|83333",
+      "matchday": 20,
+      "kickoff": "2027-02-05T19:30:00Z",
+      "homeTeam": "Werder Bremen",
+      "awayTeam": "FC Koln"
     },
     {
       "id": "2627|20|83328",
@@ -409,20 +381,6 @@
       "awayTeam": "Freiburg"
     },
     {
-      "id": "2627|20|83332",
-      "matchday": 20,
-      "kickoff": "2027-02-06T14:30:00Z",
-      "homeTeam": "Hamburg",
-      "awayTeam": "RB Leipzig"
-    },
-    {
-      "id": "2627|20|83333",
-      "matchday": 20,
-      "kickoff": "2027-02-06T14:30:00Z",
-      "homeTeam": "Werder Bremen",
-      "awayTeam": "FC Koln"
-    },
-    {
       "id": "2627|20|83334",
       "matchday": 20,
       "kickoff": "2027-02-06T14:30:00Z",
@@ -430,11 +388,32 @@
       "awayTeam": "Union Berlin"
     },
     {
+      "id": "2627|20|83332",
+      "matchday": 20,
+      "kickoff": "2027-02-06T17:30:00Z",
+      "homeTeam": "Hamburg",
+      "awayTeam": "RB Leipzig"
+    },
+    {
+      "id": "2627|20|83327",
+      "matchday": 20,
+      "kickoff": "2027-02-07T14:30:00Z",
+      "homeTeam": "Bayern Munich",
+      "awayTeam": "Elversberg"
+    },
+    {
       "id": "2627|20|83335",
       "matchday": 20,
-      "kickoff": "2027-02-06T14:30:00Z",
+      "kickoff": "2027-02-07T16:30:00Z",
       "homeTeam": "SC Paderborn 07",
       "awayTeam": "Dortmund"
+    },
+    {
+      "id": "2627|21|83344",
+      "matchday": 21,
+      "kickoff": "2027-02-12T19:30:00Z",
+      "homeTeam": "Elversberg",
+      "awayTeam": "Schalke 04"
     },
     {
       "id": "2627|21|83336",
@@ -458,20 +437,6 @@
       "awayTeam": "SC Paderborn 07"
     },
     {
-      "id": "2627|21|83339",
-      "matchday": 21,
-      "kickoff": "2027-02-13T14:30:00Z",
-      "homeTeam": "Freiburg",
-      "awayTeam": "Ein Frankfurt"
-    },
-    {
-      "id": "2627|21|83340",
-      "matchday": 21,
-      "kickoff": "2027-02-13T14:30:00Z",
-      "homeTeam": "Augsburg",
-      "awayTeam": "Werder Bremen"
-    },
-    {
       "id": "2627|21|83341",
       "matchday": 21,
       "kickoff": "2027-02-13T14:30:00Z",
@@ -488,16 +453,30 @@
     {
       "id": "2627|21|83343",
       "matchday": 21,
-      "kickoff": "2027-02-13T14:30:00Z",
+      "kickoff": "2027-02-13T17:30:00Z",
       "homeTeam": "FC Koln",
       "awayTeam": "Hamburg"
     },
     {
-      "id": "2627|21|83344",
+      "id": "2627|21|83340",
       "matchday": 21,
-      "kickoff": "2027-02-13T14:30:00Z",
-      "homeTeam": "Elversberg",
-      "awayTeam": "Schalke 04"
+      "kickoff": "2027-02-14T14:30:00Z",
+      "homeTeam": "Augsburg",
+      "awayTeam": "Werder Bremen"
+    },
+    {
+      "id": "2627|21|83339",
+      "matchday": 21,
+      "kickoff": "2027-02-14T16:30:00Z",
+      "homeTeam": "Freiburg",
+      "awayTeam": "Ein Frankfurt"
+    },
+    {
+      "id": "2627|22|83352",
+      "matchday": 22,
+      "kickoff": "2027-02-19T19:30:00Z",
+      "homeTeam": "Schalke 04",
+      "awayTeam": "Freiburg"
     },
     {
       "id": "2627|22|83345",
@@ -514,34 +493,6 @@
       "awayTeam": "SC Paderborn 07"
     },
     {
-      "id": "2627|22|83347",
-      "matchday": 22,
-      "kickoff": "2027-02-20T14:30:00Z",
-      "homeTeam": "Leverkusen",
-      "awayTeam": "Mainz 05"
-    },
-    {
-      "id": "2627|22|83348",
-      "matchday": 22,
-      "kickoff": "2027-02-20T14:30:00Z",
-      "homeTeam": "Ein Frankfurt",
-      "awayTeam": "RB Leipzig"
-    },
-    {
-      "id": "2627|22|83349",
-      "matchday": 22,
-      "kickoff": "2027-02-20T14:30:00Z",
-      "homeTeam": "M'gladbach",
-      "awayTeam": "FC Koln"
-    },
-    {
-      "id": "2627|22|83350",
-      "matchday": 22,
-      "kickoff": "2027-02-20T14:30:00Z",
-      "homeTeam": "Hamburg",
-      "awayTeam": "Hoffenheim"
-    },
-    {
       "id": "2627|22|83351",
       "matchday": 22,
       "kickoff": "2027-02-20T14:30:00Z",
@@ -549,18 +500,39 @@
       "awayTeam": "Dortmund"
     },
     {
-      "id": "2627|22|83352",
-      "matchday": 22,
-      "kickoff": "2027-02-20T14:30:00Z",
-      "homeTeam": "Schalke 04",
-      "awayTeam": "Freiburg"
-    },
-    {
       "id": "2627|22|83353",
       "matchday": 22,
       "kickoff": "2027-02-20T14:30:00Z",
       "homeTeam": "Elversberg",
       "awayTeam": "Union Berlin"
+    },
+    {
+      "id": "2627|22|83348",
+      "matchday": 22,
+      "kickoff": "2027-02-20T17:30:00Z",
+      "homeTeam": "Ein Frankfurt",
+      "awayTeam": "RB Leipzig"
+    },
+    {
+      "id": "2627|22|83349",
+      "matchday": 22,
+      "kickoff": "2027-02-21T14:30:00Z",
+      "homeTeam": "M'gladbach",
+      "awayTeam": "FC Koln"
+    },
+    {
+      "id": "2627|22|83350",
+      "matchday": 22,
+      "kickoff": "2027-02-21T16:30:00Z",
+      "homeTeam": "Hamburg",
+      "awayTeam": "Hoffenheim"
+    },
+    {
+      "id": "2627|22|83347",
+      "matchday": 22,
+      "kickoff": "2027-02-21T18:30:00Z",
+      "homeTeam": "Leverkusen",
+      "awayTeam": "Mainz 05"
     },
     {
       "id": "2627|23|83354",
@@ -2381,6 +2353,42 @@
       "awayTeam": "Werder Bremen",
       "homeGoals": 2,
       "awayGoals": 0
+    },
+    {
+      "id": "2627|14|83275",
+      "matchday": 14,
+      "kickoff": "2026-12-19T14:30:00Z",
+      "homeTeam": "Leverkusen",
+      "awayTeam": "Ein Frankfurt",
+      "homeGoals": 4,
+      "awayGoals": 1
+    },
+    {
+      "id": "2627|14|83277",
+      "matchday": 14,
+      "kickoff": "2026-12-19T14:30:00Z",
+      "homeTeam": "Augsburg",
+      "awayTeam": "SC Paderborn 07",
+      "homeGoals": 3,
+      "awayGoals": 2
+    },
+    {
+      "id": "2627|14|83278",
+      "matchday": 14,
+      "kickoff": "2026-12-19T14:30:00Z",
+      "homeTeam": "Mainz 05",
+      "awayTeam": "FC Koln",
+      "homeGoals": 2,
+      "awayGoals": 2
+    },
+    {
+      "id": "2627|14|83281",
+      "matchday": 14,
+      "kickoff": "2026-12-19T14:30:00Z",
+      "homeTeam": "Elversberg",
+      "awayTeam": "Hamburg",
+      "homeGoals": 1,
+      "awayGoals": 1
     }
   ],
   "market": {
