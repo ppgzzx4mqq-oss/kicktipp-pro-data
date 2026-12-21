@@ -1,14 +1,7 @@
 {
   "season": "2026/27",
-  "generatedAt": "2026-12-20T19:22:27Z",
+  "generatedAt": "2026-12-21T00:25:52Z",
   "fixtures": [
-    {
-      "id": "2627|14|83280",
-      "matchday": 14,
-      "kickoff": "2026-12-20T18:30:00Z",
-      "homeTeam": "Schalke 04",
-      "awayTeam": "M'gladbach"
-    },
     {
       "id": "2627|15|83282",
       "matchday": 15,
@@ -2395,6 +2388,15 @@
       "awayTeam": "Hoffenheim",
       "homeGoals": 1,
       "awayGoals": 5
+    },
+    {
+      "id": "2627|14|83280",
+      "matchday": 14,
+      "kickoff": "2026-12-20T18:30:00Z",
+      "homeTeam": "Schalke 04",
+      "awayTeam": "M'gladbach",
+      "homeGoals": 2,
+      "awayGoals": 1
     }
   ],
   "market": {
